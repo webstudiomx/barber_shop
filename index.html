@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Studio Fade Barbería | Demo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+html{scroll-behavior:smooth;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins', sans-serif;}
+body{background:#0b0b0b;color:white;}
+
+.demo-banner{
+background:#d4af37;
+color:black;
+text-align:center;
+padding:10px;
+font-weight:600;
+}
+
+/* NAVBAR */
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 60px;position:fixed;width:100%;
+background:rgba(0,0,0,.65);backdrop-filter: blur(10px);z-index:999;
+}
+.logo{color:#d4af37;font-weight:700;font-size:22px;}
+nav a{color:white;text-decoration:none;margin-left:25px;font-weight:500;transition:.3s;}
+nav a:hover{color:#d4af37;}
+
+/* HERO */
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070');
+background-size:cover;background-position:center;
+display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;
+}
+header h1{font-size:64px;color:#d4af37;}
+header p{margin:20px 0;font-size:20px;max-width:600px;}
+.btn{background:#d4af37;color:black;padding:16px 36px;border-radius:40px;text-decoration:none;font-weight:700;transition:.3s;}
+.btn:hover{transform:scale(1.05);}
+
+/* SECTIONS */
+section{padding:100px 20px;max-width:1200px;margin:auto;text-align:center;scroll-margin-top:90px;}
+h2{color:#d4af37;font-size:36px;margin-bottom:50px;}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;}
+.card{background:#161616;padding:40px 25px;border-radius:18px;transition:.3s;}
+.card:hover{transform:translateY(-10px);background:#1f1f1f;}
+
+/* PRICES */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;}
+.price-card{background:#161616;padding:40px;border-radius:18px;transition:.3s;}
+.price-card:hover{transform:translateY(-10px);}
+.price{font-size:32px;color:#d4af37;margin:15px 0;}
+
+/* TESTIMONIALS */
+.testimonials{background:#121212;}
+.testimonial{max-width:700px;margin:20px auto;font-style:italic;opacity:.9;}
+
+/* MAPA */
+.map-container{margin-top:40px;border-radius:20px;overflow:hidden;box-shadow:0 0 25px rgba(0,0,0,.6);}
+.map-container iframe{width:100%;height:400px;border:0;}
+
+/* CONTACT */
+.contact{background:#d4af37;color:black;padding:80px 20px;text-align:center;}
+.contact h2{color:black;margin-bottom:20px;}
+.contact p{margin:10px 0;font-weight:500;}
+.contact .btn{background:black;color:white;margin-top:20px;}
+
+/* FOOTER */
+footer{padding:30px;text-align:center;background:black;opacity:.8;}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+position:fixed;bottom:25px;right:25px;background:#25D366;color:white;
+padding:16px 18px;border-radius:50%;font-size:22px;text-decoration:none;
+box-shadow:0 0 15px rgba(0,0,0,.4);transition:.3s;
+}
+.whatsapp:hover{transform:scale(1.1);}
+</style>
+</head>
+
+<body>
+
+<div class="demo-banner">
+⚠️ Esta es una página DEMO de ejemplo. Tu negocio puede tener una página similar personalizada.
+</div>
+
+<nav>
+<div class="logo">Studio Fade Barbería</div>
+<div>
+<a href="#servicios">Servicios</a>
+<a href="#precios">Precios</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<header>
+<h1>Studio Fade Barbería</h1>
+<p>
+Barbería moderna especializada en cortes clásicos, degradados y cuidado profesional de barba.
+Esta página es un ejemplo de cómo podría verse tu negocio en internet.
+</p>
+<a class="btn" href="#contacto">Solicitar información</a>
+</header>
+
+<section id="servicios">
+<h2>Servicios</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Corte Clásico</h3>
+<p>Corte tradicional con asesoría de estilo personalizada. (Servicio de ejemplo)</p>
+</div>
+
+<div class="card">
+<h3>Fade / Degradado</h3>
+<p>Degradado moderno con acabado limpio y profesional. (Servicio de ejemplo)</p>
+</div>
+
+<div class="card">
+<h3>Corte + Barba</h3>
+<p>Servicio completo con perfilado e hidratación de barba. (Servicio de ejemplo)</p>
+</div>
+
+</div>
+</section>
+
+<section id="precios">
+<h2>Precios de ejemplo</h2>
+
+<div class="prices">
+
+<div class="price-card">
+<h3>Corte</h3>
+<div class="price">$150</div>
+<p>45 minutos — Precio de demostración</p>
+</div>
+
+<div class="price-card">
+<h3>Corte + Barba</h3>
+<div class="price">$220</div>
+<p>Servicio completo — Precio de demostración</p>
+</div>
+
+<div class="price-card">
+<h3>Barba</h3>
+<div class="price">$120</div>
+<p>Perfilado profesional — Precio de demostración</p>
+</div>
+
+</div>
+</section>
+
+<section id="ubicacion">
+<h2>Ubicación</h2>
+<p>Av. Reforma 123, Zona Centro, Ciudad de México (Dirección de ejemplo)</p>
+
+<div class="map-container">
+<iframe src="https://maps.google.com/maps?q=cdmx&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+</section>
+
+<section class="testimonials">
+<h2>Opiniones</h2>
+
+<p class="testimonial">
+⭐⭐⭐⭐⭐ “Excelente atención y muy buen servicio. Volvería sin dudarlo.” — Carlos M. (Opinión de ejemplo)
+</p>
+
+<p class="testimonial">
+⭐⭐⭐⭐⭐ “Ambiente profesional y resultados increíbles.” — Luis R. (Opinión de ejemplo)
+</p>
+</section>
+
+<section id="contacto" class="contact">
+<h2>Contacto</h2>
+
+<p>📍 Av. Reforma 123, CDMX (Demo)</p>
+<p>📞 55 0000 0000</p>
+<p>🕒 Lunes a Sábado — 10am a 8pm</p>
+
+<a class="btn" href="#">
+Solicitar información
+</a>
+</section>
+
+<footer>
+Página demostración — Desarrollo web para negocios
+</footer>
+
+<a class="whatsapp" href="#">💬</a>
+
+</body>
+</html>
